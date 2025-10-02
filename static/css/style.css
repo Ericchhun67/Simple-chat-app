@@ -1,0 +1,103 @@
+body {
+    
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: bisque;
+    margin:0;
+    padding:0;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+}
+
+
+
+.login-container {
+    background-color: beige;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px bisque;
+    text-align: center;
+    width: 300px;
+
+}
+
+
+.login-container input {
+    width:80px;
+    padding:10px;
+    margin: 1rem 0;
+    border: 1px solid beige;
+    border-radius: 10px;
+}
+
+
+.login-container button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background: #2980b9;
+}
+
+/* Chatroom container */
+.chat-container {
+    background: white;
+    width: 400px;
+    height: 600px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Chat messages area */
+#messages {
+    flex: 1;
+    padding: 1rem;
+    overflow-y: auto;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Individual message bubble */
+.message {
+    background: #ecf0f1;
+    margin: 5px 0;
+    padding: 8px 12px;
+    border-radius: 8px;
+    word-wrap: break-word;
+}
+
+
+/* Chat form */
+#chat-form {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #ddd;
+}
+
+#chat-form input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#chat-form button {
+    margin-left: 10px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background: #2ecc71;
+    color: white;
+    cursor: pointer;
+}
+
+#chat-form button:hover {
+    background: #27ae60;
+}
